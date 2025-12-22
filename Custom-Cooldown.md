@@ -27,6 +27,8 @@ The **cooldownThreshold** where you can use the item, this is the equation: curr
 An example, if your maxCooldown is 240 and your added one is 120. The cooldown threshold is 110 meaning if your currentCooldown is under that number you can use the item.
 
 ## Example Item Code
+This code is from 1.21.1 but the Library's code is the same both for 1.20.1 and 1.21.1
+
 ```
 package net.mokus.mokuslib.item;
 
