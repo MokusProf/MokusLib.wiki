@@ -2,6 +2,9 @@
 
 In the item code, implement MokusLibCooldownItem.
 ```
+import net.mokus.mokuslib.cooldown.MokusLibCooldownItem;
+```
+```
 @Override
 public int getMaxCooldown(ItemStack item) {
     return MAXCOOLDOWN_INT;
