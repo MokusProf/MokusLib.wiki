@@ -18,10 +18,8 @@ public int getAddedCooldown(ItemStack item) {
 It will add these methods to assign the max cooldown and the added ones.
 
 Check if you can use the item.  
-If you want the item to not be usable after it reached the cooldownThreshold you have to call this.
-```
-!checkCooldown(user, this); 
-```
+If you want the item to not be usable after it reached the cooldownThreshold you have to call this.  
+```!checkCooldown(user, this); ```
 
 To apply the cooldown:  
 ```applyCooldown(playerEntity, stack);```
