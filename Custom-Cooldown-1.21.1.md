@@ -1,6 +1,6 @@
 ## Custom Cooldown
 
-In the item code, implement MokusLibCooldwonItem.
+In the item code, implement MokusLibCooldownItem.
 ```
 @Override
 public int getMaxCooldown(ItemStack item) {
