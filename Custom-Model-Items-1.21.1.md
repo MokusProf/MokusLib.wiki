@@ -64,6 +64,26 @@ In this example, there are 3 models (counting the default one).
 You can have as many as you want, and you can change your Models by changing the ItemComponent: MokusLibItemComponents.MOKUS_SKIN_DATA;
 
 
+## You can use multiple variables to say when to use certain models, like:
+
+```
+default boolean onlyOneInventoryModel() {
+        return false;
+    }
+```  
+
+By default, this is false, but by turning it to true, your item will only have one inventory model regardless of what the MokusLibItemComponents.MOKUS_SKIN_DATA has in.  
+
+
+```
+default boolean hasInventoryModel() {
+        return true;
+    }
+```  
+
+Here you can disable the inventory model, so the item uses the hand model. This is here so when using 16x16 textures you don't need to also make an inventory variant. By default this is set to true.
+
+
 # Examples
 
 ## Inventory Only Item code
